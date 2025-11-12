@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Aktifo-A Book";
+
+}
+
+/* section one code for all sizes */
+/* big screen code  */
+body {
+    color: #111;
+    background: #fff;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 40px;
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px;
+    background: url(image/banner2x.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    /* padding: 0 10%; */
+}
+
+/* --- Left Content Container --- */
+.container .left-container {
+    /* max-width: 550px; */
+    flex: 1 1 500px;
+    /* Allows container to grow and shrink */
+
+}
+
+.left-container figure img {
+    max-width: 200px;
+    margin-bottom: 40px;
+    margin-top: 0;
+}
+
+.left-container article h2 {
+    font-size: 1.9em;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.left-container article p {
+    font-size: 1.1rem;
+    color: #292929;
+    margin-bottom: 30px;
+}
+
+.left-container .logo {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 40px;
+    margin-left: 15px;
+}
+
+.left-container .logo div {
+    text-align: center;
+}
+
+.left-container .logo div img {
+    width: 50px;
+    height: 50px;
+    background-color: #292929;
+    border-radius: 50%;
+    padding: 12px;
+    object-fit: contain;
+}
+
+.left-container .logo div p {
+    font-size: 14px;
+    /* margin-top: 4px; */
+}
+
+
+
+
+/* --- Right Form Container --- */
+.right-container {
+    /* max-width: 500px; */
+    width: 100%;
+    flex: 1 1 450px;
+    /* it will allowed to grow and shrink */
+    margin: 0;
+
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    box-shadow: 0px 14px 27px #00000017;
+}
+
+.card h2 {
+    /* margin: 0 0 5px 0; */
+    color: #333;
+    font-size: 1.8em;
+}
+
+.card p {
+    margin: 0 0 20px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 13px;
+    color: #444;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.full-width {
+    grid-column: span 2;
+    /* amking it two take full space */
+}
+
+button {
+    background: #F26621;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #d65a12;
+}
+
+.checkbox-group {
+    display: flex;
+    gap: 10px;
+    align-items: start;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.checkbox-group label {
+    font-weight: normal;
+    color: #555;
+    font-size: 13px;
+}
+
+
+
+
+/* --- Responsive Media Queries --- */
+
+/* Tablet and smaller dsektops */
+@media only screen and (max-width: 1024px) {
+
+    /* apply  When css wikk less than or equal to 1024px*/
+    .container {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .left-container .logo {
+        justify-content: center;
+        margin: 0;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .container {
+        background: none;
+    }
+
+    .left-container {
+        position: relative;
+    }
+
+    .left-container article h2 {
+        font-size: 1.6em;
+
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: span 1;
+
+    }
+
+    .left-container .logo {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+}
+
+/* section two code for all screen size */
+.inq-section {
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content: start;
+    /* align-items: center; */
+    gap: 40px;
+    width: 100%;
+    min-height: 90vh;
+    /* padding: 40px; */
+    background: url(image/sec-section2x.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right;
+    /* padding: 0 10%; */
+
+}
+
+.inq-section .inq-container {
+    margin-top: 50px;
+    margin-left: 210px;
+
+}
+
+.inq-container div {
+    width: 30vw;
+}
+
+.inq-container div h2 {
+    font-size: 30px;
+    font-weight: 900;
+
+}
+
+.inq-container>div p {
+    margin-bottom: 20px;
+}
+
+.inq-container div>h4 {
+    margin-bottom: 10px;
+}
+
+.inq-container div ul {
+    padding-left: 20px;
+}
+
+.inq-container div ul li {
+    padding: 10px 0;
+}
+
+.inq-container div {
+    margin-top: 20px;
+}
+
+.inq-container button {
+    margin-top: 30px;
+    width: 200px;
+    letter-spacing: 2px;
+}
+
+/* responsiveness for this section  */
+
+
+/* Medium (md) */
+@media (min-width: 1000px) and (max-width: 1420px) {
+    .inq-section {
+        background: url(image/Mask\ Group\ 1@2x.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+}
+
